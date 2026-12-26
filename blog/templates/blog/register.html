@@ -1,38 +1,57 @@
-    {% extends "blog/base.html" %}
-    {% block title %}
-    Đăng ký
-    {% endblock %}
-    {% block content %}
+{% extends "blog/base.html" %}
+{% block title %}
+Đăng ký
+{% endblock %}
 
-    <div class="container">
-        <div class="row justify-content-center mt-5" style="min-height: 750px;">
-            <div class="col-md-6">
-                <div class="card-body">
-                    <h2 class="text-center">Đăng kí tài khoản</h2>
+{% block content %}
+<div class="container">
+    <div class="row justify-content-center mt-5" style="min-height: 750px;">
+        <div class="col-md-6 col-lg-5">
+            <!-- Khung có viền (border) va đổ bóng -->
+            <div class="card border border-secondary-subtle shadow-sm rounded-3">
+                <div class="card-body p-4 p-md-5">
+                    <h2 class="text-center mb-4 fw-bold">Đăng kí tài khoản</h2>
                     <div class="alert d-none" role="alert" id="thongBao"></div>
-                        <form action="" id="formDangKy">
-                            <div class="mb-3">
-                                <label for="" class="form-label">Tên đăng nhập</label>
-                                <input type="text" id="username" class="form-control">
-                                <span id="usernameError" class="text-danger small"></span>
-                            </div>
 
-                            <div class="mb-3">
-                                <label for="" class="form-label">Mật khẩu</label>
-                                <input type="password" id="password" class="form-control">
-                                <span id="passwordError" class="text-danger small"></span>
-                            </div>
+                    <form action="" id="formDangKy">
+                        <div class="mb-3">
+                            <label for="username" class="form-label">Tên đăng nhập</label>
+                            <input type="text" id="username" class="form-control">
+                            <span id="usernameError" class="text-danger small"></span>
+                        </div>
 
-                            <div class="mb-3">
-                                <label for="" class="form-label">Xác nhận mật khẩu</label>
-                                <input type="password" id="password2" class="form-control">
-                                <span id="password2Error" text-danger small></span>
-                            </div>
+                        <div class="mb-3">
+                            <label for="password" class="form-label">Mật khẩu</label>
+                            <input type="password" id="password" class="form-control">
+                            <span id="passwordError" class="text-danger small"></span>
+                        </div>
 
-                            <button type="submit" class="btn btn-primary w-100">Đăng ký</button>
-                        </form>
+                        <div class="mb-3">
+                            <label for="password2" class="form-label">Xác nhận mật khẩu</label>
+                            <input type="password" id="password2" class="form-control">
+                            <span id="password2Error" class="text-danger small"></span>
+                        </div>
+
+                        <!-- Checkbox đồng ý điều khoản -->
+                        <div class="form-check mb-4">
+                            <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+                            <label class="form-check-label small" for="agreeTerms">
+                                Tôi đồng ý với điều khoản của trang web
+                            </label>
+                        </div>
+
+                        <!-- Nút đăng ký -->
+                        <div class="d-flex justify-content-center">
+                            <button type="submit" class="btn btn-primary px-4">Đăng ký</button>
+                        </div>
+
+                        <div class="d-flex justify-content-center mt-5">
+                            <span class="mx-2">Đã có tài khoản?</span><span style="color: rgb(0, 128, 255);">Đăng nhập</span>
+                        </div>
+                    </form>
                 </div>
             </div>
         </div>
     </div>
+</div>
 {% endblock %}
